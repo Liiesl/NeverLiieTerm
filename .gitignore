@@ -1,0 +1,7 @@
+tab_meta/
+tab_history/
+*.crt
+*.key
+CustomTitleBar/
+libs/
+session_state.json
