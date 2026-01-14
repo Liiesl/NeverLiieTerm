@@ -5,3 +5,6 @@ tab_history/
 CustomTitleBar/
 libs/
 session_state.json
+__pycache__/
+.pyc
+server.log
