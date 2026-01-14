@@ -14,4 +14,4 @@ jobs:
           curl -X POST https://api.github.com/repos/Liiesl/NeverLiie/dispatches \
           -H 'Accept: application/vnd.github.everest-preview+json' \
           -H 'Authorization: token ${{ secrets.PAT_TOKEN }}' \
-          --data '{"event_type": "update-submodules"}'
+          --data '{"event_type": "update-submodules", "client_payload": { "module_name": "terminal" }}'
